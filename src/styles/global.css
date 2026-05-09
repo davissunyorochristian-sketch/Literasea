@@ -1,0 +1,15 @@
+@font-face {
+  font-family: "Poppins";
+  src: url("../../public/assets/fonts/MosteraRegular-X38pZ.otf") format("opentype");
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+  font-weight: normal;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "MosteraRegular", cursive, sans-serif;
+  color: #5591c2;
+}
